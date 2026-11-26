@@ -1,6 +1,7 @@
 ---
 name: atelier-methodo
 description: "Atelier sur un seul point de la méthodologie (methodologie.md) : le discuter, le tester sur une chanson, consigner la décision. Quand l'utilisateur veut trancher un point de méthode."
+user-invocable: false
 ---
 
 # Atelier de méthode

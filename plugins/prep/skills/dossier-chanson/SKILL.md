@@ -1,6 +1,7 @@
 ---
 name: dossier-chanson
 description: Prépare le dossier d'une chanson déjà rangée dans 02-paroles (fiche d'identité et parties) en suivant methodologie.md. Quand l'utilisateur demande le dossier d'une chanson.
+user-invocable: false
 ---
 
 # Préparer le dossier d'une chanson
