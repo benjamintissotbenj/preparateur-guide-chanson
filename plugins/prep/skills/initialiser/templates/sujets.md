@@ -12,3 +12,4 @@
 - [ ] Quels niveaux couvrir au-delà de A2 et B1 ? — méthodologie v0.1 — AAAA-MM-JJ
 - [ ] Le repère (ex. C09) désigne un groupe : faut-il un identifiant unique par chanson ? — méthodologie v0.1 — AAAA-MM-JJ
 - [ ] Quelle place pour les parcours hors modèle (complément Racisme, parcours Ibiza) ? — méthodologie v0.1 — AAAA-MM-JJ
+- [ ] Peut-on citer de courtes expressions des paroles (lexique, expressions à réemployer), ou seulement des numéros de ligne ? — préparateur — AAAA-MM-JJ

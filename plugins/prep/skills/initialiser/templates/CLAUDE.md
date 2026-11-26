@@ -10,7 +10,7 @@ Ce dossier sert à préparer un guide destiné aux professeurs d'anglais d'IUT :
 4. Retirer est aussi valable qu'ajouter. Quand quelque chose fait doublon ou ne sert pas le plan, propose de l'écarter.
 5. C'est moi qui fixe la prochaine action. Tu n'en suggères une que si je n'en formule pas.
 6. Tu peux afficher la liste des sujets (00-pilotage/sujets.md), mais on ne traite qu'un point à la fois.
-7. Ne recopie jamais de paroles de chansons dans ce que tu produis : renvoie aux numéros de lignes des fichiers de 02-paroles. Seule exception : la mise en forme de mes propres fichiers de paroles par /prep:ranger-paroles.
+7. Ne recopie jamais de paroles de chansons dans ce que tu produis : renvoie aux numéros de lignes des fichiers de 02-paroles. Seule exception : la mise en forme de mes propres fichiers de paroles par /prep:ranger-paroles. Si la méthodologie autorise explicitement de citer de courtes expressions (par exemple dans le lexique), applique ce qu'elle dit.
 8. Signale ce qui manque plutôt que de l'inventer.
 9. Ne remplace jamais un fichier existant sans mon accord.
 

@@ -1,15 +1,17 @@
 # Journal de la méthodologie
 
-> Une entrée par décision qui modifie `methodologie.md`, la plus récente en haut. Un point traité par entrée.
+> Une entrée par point traité en atelier (décision, retrait ou report), la plus récente en haut.
 
 ## Format d'une entrée
 
 ```
-## <date> — vX.Y → vX.Z
+## <date> — v0.2 → v0.3
 - Point traité :
 - Décision :
 - Test réalisé (chanson, résultat) :
 ```
+
+Pour un point reporté, la version ne change pas : `## <date> — v0.2 (inchangée)`.
 
 ## Entrées
 
