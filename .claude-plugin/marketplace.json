@@ -1,0 +1,16 @@
+{
+  "name": "preparateur-guide-chanson",
+  "owner": {
+    "name": "Benjamin Tissot",
+    "url": "https://github.com/benjamintissot"
+  },
+  "description": "Marketplace du plugin prep : préparer un guide pour construire des séances d'anglais à partir de chansons.",
+  "plugins": [
+    {
+      "name": "prep",
+      "displayName": "Préparateur du guide chanson",
+      "source": "./plugins/prep",
+      "description": "Cadre la préparation du guide chanson : dossier de travail, paroles, dossiers de chanson, méthodologie, relecture."
+    }
+  ]
+}
