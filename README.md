@@ -5,7 +5,7 @@ Plugin Cowork (`prep`) qui cadre la préparation d'un guide pour construire des 
 ## Installation (Cowork, une seule fois)
 
 1. Dans l'application Claude, onglet **Cowork** : **Customize → Plugins → Add marketplace**.
-2. Saisir `benjamintissot/preparateur-guide-chanson`, valider, puis installer le plugin **prep**.
+2. Saisir `benjamintissotbenj/preparateur-guide-chanson`, valider, puis installer le plugin **prep**.
 3. Créer un projet Cowork « Guide chanson » et coller le contenu de [`instructions-projet-cowork.md`](instructions-projet-cowork.md) dans ses instructions.
 4. Dans ce projet, lancer `/prep:initialiser` pour créer le dossier de travail.
 
