@@ -95,6 +95,8 @@ Puis :
 
 Si l'utilisateur a choisi de refaire une partie, ne rédige que ce fichier. S'il a choisi de compléter, ne rédige que les fichiers manquants.
 
+Quand une partie contient à la fois un document pour les étudiants et son corrigé (par exemple fiche élève et corrigé de grammaire), place le corrigé après un titre `## Corrigé`, pour qu'on puisse distribuer ou faire relire la partie élève seule.
+
 Crée le dossier cible s'il n'existe pas, puis écris les fichiers. Vérifie avant chaque écriture que le fichier n'existe pas (sauf remplacement accepté à l'étape 2).
 
 ### 7. Noter dans le journal de bord
