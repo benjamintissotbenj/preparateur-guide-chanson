@@ -10,6 +10,7 @@
       "name": "prep",
       "displayName": "Préparateur du guide chanson",
       "source": "./plugins/prep",
+      "version": "0.2.1",
       "description": "Cadre la préparation du guide chanson : dossier de travail, paroles, dossiers de chanson, méthodologie, relecture."
     }
   ]
